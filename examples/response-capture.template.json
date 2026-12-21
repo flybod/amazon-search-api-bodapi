@@ -1,0 +1,19 @@
+{
+  "template_notice": "Capture wrapper for your own test. This is not the Bodapi API response schema or a real response sample.",
+  "captured_at_utc": null,
+  "request": {
+    "method": "GET",
+    "request_url": "https://gateway.bodapi.com/api/amazon/v1/api-v1-amazon-search",
+    "query": {
+      "pages": "1",
+      "query": "Pride and prejudice",
+      "device": "desktop",
+      "domain": "com",
+      "sort_by": "bestsellers",
+      "start_page": "1",
+      "light_request": true
+    }
+  },
+  "response_http_status": null,
+  "response_body": null
+}

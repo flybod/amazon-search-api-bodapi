@@ -1,0 +1,18 @@
+{
+  "template_notice": "Request template based on Bodapi's public docs. This is not a response example.",
+  "method": "GET",
+  "documented_endpoint_label": "/api/v1/amazon/search",
+  "request_url": "https://gateway.bodapi.com/api/amazon/v1/api-v1-amazon-search",
+  "headers": {
+    "X-Bodapi-Key": "${BODAPI_API_KEY}"
+  },
+  "query": {
+    "pages": "1",
+    "query": "Pride and prejudice",
+    "device": "desktop",
+    "domain": "com",
+    "sort_by": "bestsellers",
+    "start_page": "1",
+    "light_request": true
+  }
+}
